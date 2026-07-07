@@ -1,0 +1,6 @@
+{
+  "name": "Task Management System",
+  "description": "A secure, role-based task management web application featuring interactive Kanban boards, calendar views, private tasks, and downloadable Supabase PostgreSQL database configurations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

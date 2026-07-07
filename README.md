@@ -131,7 +131,7 @@ The app uses three PostgreSQL tables managed via Supabase:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/task-management-system.git
+git clone https://github.com/kavinda9210/task-management-system.git
 cd task-management-system
 ```
 
